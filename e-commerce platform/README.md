@@ -1,16 +1,111 @@
-# React + Vite
+# Femmora – E-Commerce Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## About the Project
 
-Currently, two official plugins are available:
+Femmora is a full-stack e-commerce web application developed to provide an online shopping experience. It includes a React-based frontend and a Node.js backend. The application uses MongoDB to manage data and provides API communication between the frontend and backend.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
 
-## React Compiler
+### Frontend
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- React Bootstrap
+- Axios
+- Vite
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Backend
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+femmora/
+│
+├── e-commerce platform/   # Frontend application
+│   ├── public/
+│   ├── src/
+│   ├── package.json
+│   └── vite.config.js
+│
+├── server/                # Backend application
+│   ├── Config/
+│   ├── Controllers/
+│   ├── Models/
+│   ├── Router/
+│   ├── server.js
+│   └── package.json
+│
+└── .gitignore
+```
+
+## Features
+
+- React-based user interface.
+- Product display and browsing.
+- Frontend and backend communication using Axios.
+- REST API development using Node.js and Express.js.
+- MongoDB database integration.
+- Organized backend using routes, controllers, and models.
+
+## Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/anaghaas-us/femmora---ecommerce-.git
+```
+
+### 2. Open the Project Folder
+
+```bash
+cd femmora---ecommerce-
+```
+
+### 3. Setup the Frontend
+
+```bash
+cd "e-commerce platform"
+npm install
+```
+
+Start the frontend using:
+
+```bash
+npm run dev
+```
+
+### 4. Setup the Backend
+
+Open another terminal and navigate to the backend:
+
+```bash
+cd server
+npm install
+```
+
+Check the `scripts` section in `server/package.json` to find the correct command to start the backend.
+
+### 5. Database Configuration
+
+Configure your MongoDB connection details in the backend configuration.
+
+Keep private credentials in a `.env` file and do not upload that file to GitHub.
+
+## Future Improvements
+
+- Add user authentication and authorization.
+- Improve product search and filtering.
+- Add shopping cart functionality.
+- Integrate online payment.
+- Improve responsive design.
+
+## Author
+
+**Anagha A S**
+
+GitHub: [anaghaas-us](https://github.com/anaghaas-us)
