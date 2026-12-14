@@ -69,4 +69,77 @@ const login = (req, res) => {
         })
 }
 
-module.exports = { register, login }
+const getUsers = (req, res) => {
+    User.find()
+        .then((users) => {
+            res.json({
+                users: users
+            })
+        })
+        .catch((error) => {
+            res.json({
+                err: error
+            })
+        })
+}
+
+const getUserById = (req, res) => {
+    User.findById(req.params.id)
+        .then((user) => {
+            if (!user) {
+                return res.json({
+                    msg: "User not found"
+                })
+            }
+            res.json({
+                user: user
+            })
+        })
+        .catch((error) => {
+            res.json({
+                err: error
+            })
+        })
+}
+
+const updateUser = (req, res) => {
+    User.findByIdAndUpdate(req.params.id, req.body, { new: true })
+        .then((user) => {
+            if (!user) {
+                return res.json({
+                    msg: "User not found"
+                })
+            }
+            res.json({
+                msg: "User updated successfully",
+                user: user
+            })
+        })
+        .catch((error) => {
+            res.json({
+                err: error
+            })
+        })
+}
+
+const deleteUser = (req, res) => {
+    User.findByIdAndDelete(req.params.id)
+        .then((user) => {
+            if (!user) {
+                return res.json({
+                    msg: "User not found"
+                })
+            }
+            res.json({
+                msg: "User deleted successfully",
+                user: user
+            })
+        })
+        .catch((error) => {
+            res.json({
+                err: error
+            })
+        })
+}
+
+module.exports = { register, login, getUsers, getUserById, updateUser, deleteUser }
